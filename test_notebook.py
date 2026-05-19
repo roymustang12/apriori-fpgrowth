@@ -6,7 +6,7 @@ import pytest
 import statistics
 from collections import Counter
 
-DATASET_PATH = "generated_transactions_v2.dat"
+DATASET_PATH = "generated_transactions.dat"
 
 # Canonical support thresholds from instructions.md (Figure 1): 5, 10, 25, 50, 90.
 SUPPORT_THRESHOLDS = (5, 10, 25, 50, 90)
